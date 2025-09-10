@@ -34,7 +34,7 @@ function Todo() {
       handleProject();
     } else {
       alert("Please login first");
-      // Optional: Redirect to login page
+      
     }
   }, []);
 
